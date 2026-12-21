@@ -1,0 +1,132 @@
+{
+  "actualizado": "2026-12-21",
+  "categorias": [
+    { "id": "bloqueo-contrasenas", "nombre": "Bloqueo de Contraseñas" },
+    { "id": "firma-digital", "nombre": "Firma Digital" },
+    { "id": "gde-consultas", "nombre": "GDE - Consultas" },
+    { "id": "actualizacion-datos", "nombre": "Actualización de Datos" },
+    { "id": "carga-documentos", "nombre": "Carga de Documentos" },
+    { "id": "expedientes-pases", "nombre": "Expedientes y Pases" }
+  ],
+  "faqs": [
+    {
+      "id": "faq-001",
+      "categoria": "bloqueo-contrasenas",
+      "pregunta": "Pregunta reseteo de clave",
+      "respuesta": "Respuesta reseteo de clave",
+      "keywords": ["reseteo", "clave", "contraseña", "blanqueo"]
+    },
+    {
+      "id": "faq-002",
+      "categoria": "bloqueo-contrasenas",
+      "pregunta": "Pregunta bloqueo de cuenta por intentos",
+      "respuesta": "Respuesta bloqueo de cuenta por intentos",
+      "keywords": ["bloqueo", "cuenta", "acceso", "clave"]
+    },
+    {
+      "id": "faq-003",
+      "categoria": "firma-digital",
+      "pregunta": "Pregunta enviar notas",
+      "respuesta": "Respuesta enviar notas",
+      "keywords": ["enviar notas", "notas", "ccoo", "firma"]
+    },
+    {
+      "id": "faq-004",
+      "categoria": "firma-digital",
+      "pregunta": "Pregunta validez de firma digital",
+      "respuesta": "Respuesta validez de firma digital",
+      "keywords": ["firma digital", "firmar", "documento", "gedo"]
+    },
+    {
+      "id": "faq-005",
+      "categoria": "gde-consultas",
+      "pregunta": "Pregunta tipos de codigos de tramites",
+      "respuesta": "Respuesta tipos de codigos de tramites",
+      "keywords": ["codigo de tramites", "tipos", "tramite", "gde"]
+    },
+    {
+      "id": "faq-006",
+      "categoria": "gde-consultas",
+      "pregunta": "Pregunta tipos de documentos",
+      "respuesta": "Respuesta tipos de documentos",
+      "keywords": ["tipos de documentos", "gedo", "consulta", "modulos"]
+    },
+    {
+      "id": "faq-007",
+      "categoria": "gde-consultas",
+      "pregunta": "Pregunta buscar usuarios para enviar documentacion",
+      "respuesta": "Respuesta buscar usuarios para enviar documentacion",
+      "keywords": ["buscar usuarios", "enviar documentacion", "destinatario"]
+    },
+    {
+      "id": "faq-008",
+      "categoria": "actualizacion-datos",
+      "pregunta": "Pregunta recuperar expediente de usuario jubilado",
+      "respuesta": "Respuesta recuperar expediente de usuario jubilado",
+      "keywords": ["recuperar expediente", "jubilado", "usuario", "buzon"]
+    },
+    {
+      "id": "faq-009",
+      "categoria": "actualizacion-datos",
+      "pregunta": "Pregunta altas de usuario y requerimiento",
+      "respuesta": "Respuesta altas de usuario y requerimiento",
+      "keywords": ["altas de usuario", "requerimiento", "datos", "alta"]
+    },
+    {
+      "id": "faq-010",
+      "categoria": "carga-documentos",
+      "pregunta": "Pregunta como se caratula",
+      "respuesta": "Respuesta como se caratula",
+      "keywords": ["caratula", "caratular", "expediente", "carga"]
+    },
+    {
+      "id": "faq-011",
+      "categoria": "carga-documentos",
+      "pregunta": "Pregunta como confeccionar un expediente",
+      "respuesta": "Respuesta como confeccionar un expediente",
+      "keywords": ["confeccionar", "expediente", "iniciar", "documentos"]
+    },
+    {
+      "id": "faq-012",
+      "categoria": "carga-documentos",
+      "pregunta": "Pregunta como digitalizar un expediente en papel",
+      "respuesta": "Respuesta como digitalizar un expediente en papel",
+      "keywords": ["digitalizar", "papel", "escanear", "adjuntar"]
+    },
+    {
+      "id": "faq-013",
+      "categoria": "expedientes-pases",
+      "pregunta": "Pregunta devolucion de expediente enviado a otra reparticion",
+      "respuesta": "Respuesta devolucion de expediente enviado a otra reparticion",
+      "keywords": ["devuelvan", "reparticion", "error", "pase"]
+    },
+    {
+      "id": "faq-014",
+      "categoria": "expedientes-pases",
+      "pregunta": "Pregunta desbloquear realizar el pase con actividad pendiente",
+      "respuesta": "Respuesta desbloquear realizar el pase con actividad pendiente",
+      "keywords": ["desbloquear", "realizar el pase", "actividad pendiente", "pase"]
+    },
+    {
+      "id": "faq-015",
+      "categoria": "expedientes-pases",
+      "pregunta": "Pregunta seguimiento de expediente",
+      "respuesta": "Respuesta seguimiento de expediente",
+      "keywords": ["seguimiento", "expediente", "ubicacion", "historial"]
+    },
+    {
+      "id": "faq-016",
+      "categoria": "expedientes-pases",
+      "pregunta": "Pregunta mandar expediente a guarda temporal",
+      "respuesta": "Respuesta mandar expediente a guarda temporal",
+      "keywords": ["guarda temporal", "enviar", "archivo", "expediente"]
+    },
+    {
+      "id": "faq-017",
+      "categoria": "expedientes-pases",
+      "pregunta": "Pregunta sacar expediente de guarda temporal",
+      "respuesta": "Respuesta sacar expediente de guarda temporal",
+      "keywords": ["sacar", "guarda temporal", "reabrir", "expediente"]
+    }
+  ]
+}
