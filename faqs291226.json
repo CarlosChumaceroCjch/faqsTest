@@ -27,7 +27,7 @@
       "id": "faq-003",
       "categoria": "bloqueo-contrasenas",
       "pregunta": "Si no puedo ingresar a GDE, ¿qué debo verificar antes?",
-      "respuesta": "Entrá desde el enlace oficial https://cas.gde.jujuy.gob.ar/acceso/login/?generateToken=true&generateIDP=true& en computadora y revisá estas causas frecuentes:<ul><li><strong>Credenciales:</strong> usuario sin espacios, clave copiada exacta y sin vencimiento (la temporal dura 24 horas).</li><li><strong>Correo:</strong> buzón registrado con espacio libre (si está lleno, no llega el reseteo).</li><li><strong>Navegador y red:</strong> borrar historial/caché, cerrar sesión o probar otra conexión.</li><li><strong>Estado de cuenta:</strong> bloqueo temporal por reintentos, falta de alta/activación o entorno de testing sin habilitación.</li><li><strong>Caída del servicio:</strong> errores tipo 504 o intermitencias generales de GDE/Nación.</li></ul>",
+      "respuesta": "Entrá desde el enlace oficial https://cas.gde.jujuy.gob.ar/acceso/login/?generateToken=true&generateIDP=true& en computadora y revisá estas causas frecuentes:\n- Credenciales: usuario sin espacios, clave copiada exacta y sin vencimiento (la temporal dura 24 horas).\n- Correo: buzón registrado con espacio libre (si está lleno, no llega el reseteo).\n- Navegador y red: borrar historial/caché, cerrar sesión o probar otra conexión.\n- Estado de cuenta: bloqueo temporal por reintentos, falta de alta/activación o entorno de testing sin habilitación.\n- Caída del servicio: errores tipo 504 o intermitencias generales de GDE/Nación.",
       "keywords": ["ingresar", "acceso", "login", "cas", "bloqueo", "reintentos", "cache", "504", "buzon lleno"]
     },
     {
@@ -104,14 +104,14 @@
       "id": "faq-014",
       "categoria": "gde-consultas",
       "pregunta": "¿Qué son los códigos de trámite y qué tipos existen?",
-      "respuesta": "El código de trámite identifica el circuito, la carátula y los requisitos del expediente dentro de Expediente Electrónico (EE). En términos operativos se distinguen:<ul><li><strong>Trámites internos:</strong> originados por áreas o agentes de la propia Administración.</li><li><strong>Trámites externos:</strong> originados por ciudadanos, proveedores o terceros ajenos al organismo (suelen requerir datos de persona física o jurídica).</li></ul>(Los códigos exactos y campos obligatorios dependen del catálogo configurado en cada implementación).",
+      "respuesta": "El código de trámite identifica el circuito, la carátula y los requisitos del expediente dentro de Expediente Electrónico (EE). En términos operativos se distinguen: Trámites internos (originados por áreas o agentes de la propia Administración) y Trámites externos (originados por ciudadanos, proveedores o terceros ajenos al organismo; suelen requerir datos de persona física o jurídica). Los códigos exactos y campos obligatorios dependen del catálogo configurado en cada implementación.",
       "keywords": ["codigo de tramites", "trata", "tipos", "internos", "externos", "ee"]
     },
     {
       "id": "faq-015",
       "categoria": "gde-consultas",
       "pregunta": "¿Qué tipos de documentos existen en GDE?",
-      "respuesta": "En GEDO, al confeccionar un documento se destacan tres modalidades principales: <strong>libre</strong> (redactado directamente en el editor del sistema), <strong>importado</strong> (armado a partir de un archivo externo, como un PDF escaneado) y <strong>template</strong> (basado en una plantilla con campos estructurados o predefinidos). Más allá de esa clasificación operativa de origen, cada implementación distingue atributos de uso como comunicable o no comunicable, esquema de firma y nivel de reserva.",
+      "respuesta": "En GEDO, al confeccionar un documento se destacan tres modalidades principales: libre (redactado directamente en el editor del sistema), importado (armado a partir de un archivo externo, como un PDF escaneado) y template (basado en una plantilla con campos estructurados o predefinidos). Más allá de esa clasificación operativa de origen, cada implementación distingue atributos de uso como comunicable o no comunicable, esquema de firma y nivel de reserva.",
       "keywords": ["tipos de documentos", "gedo", "libre", "importado", "template", "comunicable", "reserva"]
     },
     {
@@ -202,14 +202,14 @@
       "id": "faq-028",
       "categoria": "carga-documentos",
       "pregunta": "¿Cómo confeccionar un expediente electrónico?",
-      "respuesta": "<ol><li>Asegurate de tener el expediente caratulado y asignado en tu Buzón de Tareas (o adquirido desde el Buzón Grupal).</li><li>Generá y firmá previamente los documentos necesarios en GEDO.</li><li>Abrí el expediente en EE, vinculá los documentos correspondientes y usá Realizar Pase indicando motivo, estado (por ejemplo, pasar de Iniciación a Tramitación) y destino.</li></ol>",
+      "respuesta": "1. Asegurate de tener el expediente caratulado y asignado en tu Buzón de Tareas (o adquirido desde el Buzón Grupal).\n2. Generá y firmá previamente los documentos necesarios en GEDO.\n3. Abrí el expediente en EE, vinculá los documentos correspondientes y usá Realizar Pase indicando motivo, estado (por ejemplo, pasar de Iniciación a Tramitación) y destino.",
       "keywords": ["confeccionar", "expediente", "ee", "buzon de tareas", "vincular", "realizar pase"]
     },
     {
       "id": "faq-029",
       "categoria": "carga-documentos",
       "pregunta": "¿Cómo digitalizar un expediente en papel al sistema?",
-      "respuesta": "<ul><li><strong>Preparar y escanear:</strong> reuní las fojas en orden, verificá legibilidad y unificá el material en PDF respetando los límites del sistema.</li><li><strong>Generar y firmar en GEDO:</strong> creá el documento correspondiente (por lo general, importado con firma habilitada) para darle respaldo oficial.</li><li><strong>Caratular y vincular en EE:</strong> iniciá o abrí el expediente electrónico, vinculá el/los documentos firmados y realizá el pase al siguiente sector. (Si tu organismo aplica un código de trámite específico de saneamiento o digitalización de legajos físicos, seguí esa pauta local).</li></ul>",
+      "respuesta": "Preparar y escanear: reuní las fojas en orden, verificá legibilidad y unificá el material en PDF respetando los límites del sistema. Generar y firmar en GEDO: creá el documento correspondiente (por lo general, importado con firma habilitada) para darle respaldo oficial. Caratular y vincular en EE: iniciá o abrí el expediente electrónico, vinculá el/los documentos firmados y realizá el pase al siguiente sector (si tu organismo aplica un código de trámite específico de saneamiento o digitalización de legajos físicos, seguí esa pauta local).",
       "keywords": ["digitalizar", "papel", "escanear", "pdf", "gedo", "importado", "vincular", "fojas"]
     },
     {
@@ -251,7 +251,7 @@
       "id": "faq-035",
       "categoria": "expedientes-pases",
       "pregunta": "¿Cómo hacer para que me devuelvan un expediente que mandé mal a otra repartición?",
-      "respuesta": "Una vez realizado el pase, el expediente queda bajo el control del sector o usuario destino. Para recuperarlo:<ul><li>Contactá al área receptora (por vía institucional o CCOO si corresponde) indicando número de expediente, motivo del error y destino correcto.</li><li>Pedí que adquieran el expediente si está en buzón grupal y hagan el re-pase a tu usuario o repartición.</li></ul>",
+      "respuesta": "Una vez realizado el pase, el expediente queda bajo el control del sector o usuario destino. Para recuperarlo, contactá al área receptora (por vía institucional o CCOO si corresponde) indicando número de expediente, motivo del error y destino correcto, y pedí que adquieran el expediente si está en buzón grupal y hagan el re-pase a tu usuario o repartición.",
       "keywords": ["devuelvan", "reparticion", "error", "pase", "re-pase", "buzon grupal", "ccoo"]
     },
     {
@@ -279,7 +279,7 @@
       "id": "faq-039",
       "categoria": "expedientes-pases",
       "pregunta": "¿Cómo sacar un expediente de guarda temporal?",
-      "respuesta": "La rehabilitación/extracción de Guarda Temporal requiere un permiso especial:<ul><li>Si tenés el permiso, ingresá a EE en la pestaña Rehabilitar expediente, buscá el número GDE y ejecutá la rehabilitación.</li><li>Si no lo tenés, enviá una Nota por CCOO al área o usuario habilitado consignando número de expediente, motivo y destino de asignación.</li></ul>",
+      "respuesta": "La rehabilitación/extracción de Guarda Temporal requiere un permiso especial: si tenés el permiso, ingresá a EE en la pestaña Rehabilitar expediente, buscá el número GDE y ejecutá la rehabilitación; si no lo tenés, enviá una Nota por CCOO al área o usuario habilitado consignando número de expediente, motivo y destino de asignación.",
       "keywords": ["sacar", "guarda temporal", "rehabilitar expediente", "extraccion", "permiso especial", "ccoo"]
     }
   ]
