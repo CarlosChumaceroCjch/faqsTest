@@ -1,0 +1,287 @@
+{
+  "actualizado": "2026-12-29",
+  "categorias": [
+    { "id": "bloqueo-contrasenas", "nombre": "Bloqueo de Contraseñas" },
+    { "id": "firma-digital", "nombre": "Firma Digital" },
+    { "id": "gde-consultas", "nombre": "GDE - Consultas" },
+    { "id": "actualizacion-datos", "nombre": "Actualización de Datos" },
+    { "id": "carga-documentos", "nombre": "Carga de Documentos" },
+    { "id": "expedientes-pases", "nombre": "Expedientes y Pases" }
+  ],
+  "faqs": [
+    {
+      "id": "faq-001",
+      "categoria": "bloqueo-contrasenas",
+      "pregunta": "¿Cómo solicito el blanqueo o reseteo de mi contraseña de GDE?",
+      "respuesta": "Debés solicitarlo por los canales de soporte indicando nombre y apellido, DNI/CUIL, correo electrónico registrado y repartición/sector (y, si corresponde, el usuario GDE). Una vez realizado, se envía un acceso con clave temporal que debés cambiar por una personal.",
+      "keywords": ["blanqueo", "reseteo", "contraseña", "clave", "soporte", "dni", "cuil", "correo", "temporal"]
+    },
+    {
+      "id": "faq-002",
+      "categoria": "bloqueo-contrasenas",
+      "pregunta": "¿Cuánto dura la contraseña temporal del reseteo y qué pasa si no la cambio a tiempo?",
+      "respuesta": "Tiene una vigencia de 24 horas; si vence sin que ingreses a actualizarla, caduca. Además, los reseteos quedan registrados y no se recomienda pedirlos de forma reiterada sin intentar ingresar.",
+      "keywords": ["contraseña temporal", "24 horas", "vigencia", "vence", "caduca", "reseteo"]
+    },
+    {
+      "id": "faq-003",
+      "categoria": "bloqueo-contrasenas",
+      "pregunta": "Si no puedo ingresar a GDE, ¿qué debo verificar antes?",
+      "respuesta": "Entrá desde el enlace oficial https://cas.gde.jujuy.gob.ar/acceso/login/?generateToken=true&generateIDP=true& en computadora y revisá estas causas frecuentes:<ul><li><strong>Credenciales:</strong> usuario sin espacios, clave copiada exacta y sin vencimiento (la temporal dura 24 horas).</li><li><strong>Correo:</strong> buzón registrado con espacio libre (si está lleno, no llega el reseteo).</li><li><strong>Navegador y red:</strong> borrar historial/caché, cerrar sesión o probar otra conexión.</li><li><strong>Estado de cuenta:</strong> bloqueo temporal por reintentos, falta de alta/activación o entorno de testing sin habilitación.</li><li><strong>Caída del servicio:</strong> errores tipo 504 o intermitencias generales de GDE/Nación.</li></ul>",
+      "keywords": ["ingresar", "acceso", "login", "cas", "bloqueo", "reintentos", "cache", "504", "buzon lleno"]
+    },
+    {
+      "id": "faq-004",
+      "categoria": "bloqueo-contrasenas",
+      "pregunta": "¿Cómo hago el primer ingreso o cambio de clave temporal?",
+      "respuesta": "Ingresá con el usuario y la clave enviada al correo (sin espacios al copiar/pegar), completá los campos obligatorios marcados con *, tildá los módulos correspondientes (como GEDO, CCOO, PF y EE) y definí una contraseña personal con mayúsculas, minúsculas y números.",
+      "keywords": ["primer ingreso", "cambio de clave", "clave temporal", "modulos", "gedo", "ccoo", "pf", "ee", "contraseña personal"]
+    },
+    {
+      "id": "faq-005",
+      "categoria": "bloqueo-contrasenas",
+      "pregunta": "¿Qué hacer ante error 504, lentitud o fallas al enviar/revisar/firmar?",
+      "respuesta": "Comprobá que la URL no tenga restos inválidos, cerrá sesión, borrá el historial/caché del navegador y reintentá. Si persiste en varios usuarios a la vez, puede tratarse de una intermitencia del sistema o de infraestructura.",
+      "keywords": ["error 504", "lentitud", "fallas", "enviar", "revisar", "firmar", "cache", "intermitencia", "caida"]
+    },
+    {
+      "id": "faq-006",
+      "categoria": "firma-digital",
+      "pregunta": "¿Por qué me da error al enviar a firmar una Resolución con el acrónimo RESOL?",
+      "respuesta": "RESOL tiene numeración especial (número interno y correlativo GDE) y está pensada para uso interno; si el último firmante pertenece a otra repartición, puede arrojar error al enviar a firmar.",
+      "keywords": ["resol", "resolucion", "error", "firmar", "numeracion especial", "ultimo firmante", "reparticion"]
+    },
+    {
+      "id": "faq-007",
+      "categoria": "firma-digital",
+      "pregunta": "¿Qué acrónimo usar para una nota con firma conjunta?",
+      "respuesta": "Para notas comunicables con firma conjunta se utiliza NCF.",
+      "keywords": ["ncf", "acronimo", "nota", "firma conjunta", "comunicable"]
+    },
+    {
+      "id": "faq-008",
+      "categoria": "firma-digital",
+      "pregunta": "¿En qué orden se cargan los firmantes de un documento?",
+      "respuesta": "La firma es secuencial y debe respetar la línea jerárquica, colocando primero los cargos de menor jerarquía y al final a la autoridad máxima correspondiente.",
+      "keywords": ["orden", "firmantes", "secuencial", "jerarquia", "autoridad", "firma"]
+    },
+    {
+      "id": "faq-009",
+      "categoria": "firma-digital",
+      "pregunta": "¿Cómo se gestiona la firma digital remota si el sistema indica que el DNI ya está registrado?",
+      "respuesta": "Verificá el acceso con clave fiscal/datos registrados en la plataforma correspondiente y seguí el flujo de validación y turno indicado en el portal.",
+      "keywords": ["firma digital remota", "dni registrado", "clave fiscal", "validacion", "turno"]
+    },
+    {
+      "id": "faq-010",
+      "categoria": "firma-digital",
+      "pregunta": "¿Cómo se envían notas en el sistema?",
+      "respuesta": "Las notas oficiales se gestionan desde el módulo Comunicaciones Oficiales (CCOO) (no desde un pase de expediente): se redacta el documento, se selecciona el tipo de nota habilitado, se asignan los firmantes (o firma digital/electrónica según corresponda) y se envía a los destinatarios o reparticiones. Al firmarse, queda numerada y con trazabilidad dentro del sistema.",
+      "keywords": ["enviar notas", "notas", "ccoo", "comunicaciones oficiales", "firmantes", "trazabilidad"]
+    },
+    {
+      "id": "faq-011",
+      "categoria": "gde-consultas",
+      "pregunta": "¿Qué diferencia hay entre NC y NO al generar una nota?",
+      "respuesta": "Ambos son acrónimos de nota en GEDO y su elección depende del circuito de tu organismo: NC (Nota Comunicable) se usa para enviar comunicaciones o requerimientos formales a destinatarios concretos (como altas o cambios), mientras que NO (Nota) es el tipo general orientado a vinculación o uso interno según la habilitación local.",
+      "keywords": ["nc", "no", "nota comunicable", "diferencia", "acronimo", "gedo"]
+    },
+    {
+      "id": "faq-012",
+      "categoria": "gde-consultas",
+      "pregunta": "¿Dónde consultar los instructivos paso a paso para armar expedientes y vincular documentos?",
+      "respuesta": "En el portal oficial de Moderno Jujuy (moderno.jujuy.gob.ar), donde se publican las guías de caratular expediente, iniciar documento electrónico y vincular documentos al EE.",
+      "keywords": ["instructivos", "guias", "moderno jujuy", "paso a paso", "tutorial", "vincular"]
+    },
+    {
+      "id": "faq-013",
+      "categoria": "gde-consultas",
+      "pregunta": "¿Cómo accedo a las capacitaciones y qué debo tener en cuenta sobre el aula virtual?",
+      "respuesta": "El alta al aula virtual se gestiona mediante referentes/listados y se informa por correo (con plazos breves para cambiar la clave inicial). Las aulas externas a GDE (como las de salud) son administradas por sus propios equipos, y en los chats se advirtió un cambio de plataforma a partir del 1 de enero.",
+      "keywords": ["capacitaciones", "aula virtual", "cursos", "referentes", "clave inicial", "salud"]
+    },
+    {
+      "id": "faq-014",
+      "categoria": "gde-consultas",
+      "pregunta": "¿Qué son los códigos de trámite y qué tipos existen?",
+      "respuesta": "El código de trámite identifica el circuito, la carátula y los requisitos del expediente dentro de Expediente Electrónico (EE). En términos operativos se distinguen:<ul><li><strong>Trámites internos:</strong> originados por áreas o agentes de la propia Administración.</li><li><strong>Trámites externos:</strong> originados por ciudadanos, proveedores o terceros ajenos al organismo (suelen requerir datos de persona física o jurídica).</li></ul>(Los códigos exactos y campos obligatorios dependen del catálogo configurado en cada implementación).",
+      "keywords": ["codigo de tramites", "trata", "tipos", "internos", "externos", "ee"]
+    },
+    {
+      "id": "faq-015",
+      "categoria": "gde-consultas",
+      "pregunta": "¿Qué tipos de documentos existen en GDE?",
+      "respuesta": "En GEDO, al confeccionar un documento se destacan tres modalidades principales: <strong>libre</strong> (redactado directamente en el editor del sistema), <strong>importado</strong> (armado a partir de un archivo externo, como un PDF escaneado) y <strong>template</strong> (basado en una plantilla con campos estructurados o predefinidos). Más allá de esa clasificación operativa de origen, cada implementación distingue atributos de uso como comunicable o no comunicable, esquema de firma y nivel de reserva.",
+      "keywords": ["tipos de documentos", "gedo", "libre", "importado", "template", "comunicable", "reserva"]
+    },
+    {
+      "id": "faq-016",
+      "categoria": "gde-consultas",
+      "pregunta": "¿Cómo buscar usuarios en el sistema para enviar documentación?",
+      "respuesta": "En los selectores de destinatario, firmante o pase se busca habitualmente por nombre de usuario, apellido y nombre, o filtrando por repartición/sector (según el módulo). Si un agente no aparece, conviene verificar si está dado de alta en la repartición correcta o si la comunicación/pase debe dirigirse al sector o buzón grupal.",
+      "keywords": ["buscar usuarios", "enviar documentacion", "destinatario", "firmante", "reparticion", "buzon grupal"]
+    },
+    {
+      "id": "faq-017",
+      "categoria": "actualizacion-datos",
+      "pregunta": "¿Cómo se solicita el alta de un usuario nuevo en GDE?",
+      "respuesta": "Mediante una nota formal por GDE (o planilla/formulario correspondiente según el sector) firmada por el superior jerárquico con nombre, apellido, DNI/CUIL, correo electrónico, cargo/función y repartición/sector, dirigida a las autoridades/referentes habilitados (en los chats se menciona a Fabián Arjona y/o Anahí Aracena, o al referente de la repartición).",
+      "keywords": ["alta de usuario", "usuario nuevo", "nota formal", "dni", "cuil", "superior jerarquico", "requerimiento"]
+    },
+    {
+      "id": "faq-018",
+      "categoria": "actualizacion-datos",
+      "pregunta": "¿Cómo tramito un cambio de repartición, sector o perfil en GDE?",
+      "respuesta": "Se solicita por nota formal en GDE firmada por el superior, adjuntando el acto administrativo correspondiente y verificando que el usuario no tenga expedientes pendientes de resolver (los de prueba deben pasarse a guarda temporal antes del cambio, cerrar sesión y aguardar unos minutos).",
+      "keywords": ["cambio de reparticion", "sector", "perfil", "acto administrativo", "guarda temporal", "pendientes"]
+    },
+    {
+      "id": "faq-019",
+      "categoria": "actualizacion-datos",
+      "pregunta": "¿Una misma repartición puede tener más de un usuario de Mesa de Entrada?",
+      "respuesta": "Sí, depende de la organización de la repartición y de la autorización del superior.",
+      "keywords": ["mesa de entrada", "usuarios", "reparticion", "autorizacion"]
+    },
+    {
+      "id": "faq-020",
+      "categoria": "actualizacion-datos",
+      "pregunta": "¿Cómo se pide el permiso de caratulador?",
+      "respuesta": "Mediante una nota de requerimiento por GDE solicitada y firmada por el superior jerárquico.",
+      "keywords": ["permiso caratulador", "caratular", "requerimiento", "superior jerarquico"]
+    },
+    {
+      "id": "faq-021",
+      "categoria": "actualizacion-datos",
+      "pregunta": "¿Quién figura como apoderado al configurar una licencia?",
+      "respuesta": "Al cargar los días de licencia, el campo de apoderado corresponde al superior/jefe del sector.",
+      "keywords": ["apoderado", "licencia", "superior", "jefe", "dias de licencia"]
+    },
+    {
+      "id": "faq-022",
+      "categoria": "actualizacion-datos",
+      "pregunta": "¿Cómo recuperar un expediente que quedó en poder de un usuario que se jubiló?",
+      "respuesta": "Cuando un agente causa baja o jubilación y el trámite permanece en su buzón, el pase ordinario entre usuarios no alcanza. Debés escalar el caso a tu Administrador Local / Mesa de Ayuda GDE (y, si aplica, a la jefatura/supervisión del sector con acceso a visualización de buzones) adjuntando el número de expediente, repartición y usuario destino para que reasignen o destraben la tarea desde administración.",
+      "keywords": ["recuperar expediente", "jubilado", "baja", "usuario", "buzon", "mesa de ayuda", "reasignar"]
+    },
+    {
+      "id": "faq-023",
+      "categoria": "carga-documentos",
+      "pregunta": "¿Qué acrónimo conviene usar para un documento escaneado en GEDO?",
+      "respuesta": "Podés utilizar DOC, subir el archivo y detallar el contenido en la referencia.",
+      "keywords": ["doc", "acronimo", "escaneado", "gedo", "subir archivo", "referencia"]
+    },
+    {
+      "id": "faq-024",
+      "categoria": "carga-documentos",
+      "pregunta": "¿Se puede cambiar el código de carátula una vez generado el expediente?",
+      "respuesta": "No, el código de carátula no se modifica.",
+      "keywords": ["codigo de caratula", "cambiar", "modificar", "expediente", "caratula"]
+    },
+    {
+      "id": "faq-025",
+      "categoria": "carga-documentos",
+      "pregunta": "¿Cómo corrijo un formulario o documento que me reenviaron por error de fecha?",
+      "respuesta": "Revisá Tareas pendientes en tu módulo de GDE y usá Ejecutar para continuar editando el documento antes de reenviarlo.",
+      "keywords": ["corregir", "formulario", "documento", "error de fecha", "tareas pendientes", "ejecutar", "editar"]
+    },
+    {
+      "id": "faq-026",
+      "categoria": "carga-documentos",
+      "pregunta": "¿Qué revisar si un PDF no me deja avanzar al importar o vincular?",
+      "respuesta": "Verificá que no contenga duplicado/triplicado en el mismo PDF, probá renombrar el archivo sin caracteres problemáticos o reescanearlo si el archivo está corrupto.",
+      "keywords": ["pdf", "importar", "vincular", "error", "duplicado", "renombrar", "corrupto", "escanear"]
+    },
+    {
+      "id": "faq-027",
+      "categoria": "carga-documentos",
+      "pregunta": "¿Cómo se caratula un expediente?",
+      "respuesta": "En EE, podés iniciar el trámite mediante solicitud de caratulación (enviada al sector/usuario con perfil caratulador, que la ve como tarea de Iniciar Expediente en su buzón) o caratulación directa (si tenés el permiso habilitado, eligiendo interno/externo, código de trámite y descripción). Al confirmar, el sistema asigna el número GDE del expediente.",
+      "keywords": ["caratula", "caratular", "expediente", "iniciar expediente", "directa", "solicitud"]
+    },
+    {
+      "id": "faq-028",
+      "categoria": "carga-documentos",
+      "pregunta": "¿Cómo confeccionar un expediente electrónico?",
+      "respuesta": "<ol><li>Asegurate de tener el expediente caratulado y asignado en tu Buzón de Tareas (o adquirido desde el Buzón Grupal).</li><li>Generá y firmá previamente los documentos necesarios en GEDO.</li><li>Abrí el expediente en EE, vinculá los documentos correspondientes y usá Realizar Pase indicando motivo, estado (por ejemplo, pasar de Iniciación a Tramitación) y destino.</li></ol>",
+      "keywords": ["confeccionar", "expediente", "ee", "buzon de tareas", "vincular", "realizar pase"]
+    },
+    {
+      "id": "faq-029",
+      "categoria": "carga-documentos",
+      "pregunta": "¿Cómo digitalizar un expediente en papel al sistema?",
+      "respuesta": "<ul><li><strong>Preparar y escanear:</strong> reuní las fojas en orden, verificá legibilidad y unificá el material en PDF respetando los límites del sistema.</li><li><strong>Generar y firmar en GEDO:</strong> creá el documento correspondiente (por lo general, importado con firma habilitada) para darle respaldo oficial.</li><li><strong>Caratular y vincular en EE:</strong> iniciá o abrí el expediente electrónico, vinculá el/los documentos firmados y realizá el pase al siguiente sector. (Si tu organismo aplica un código de trámite específico de saneamiento o digitalización de legajos físicos, seguí esa pauta local).</li></ul>",
+      "keywords": ["digitalizar", "papel", "escanear", "pdf", "gedo", "importado", "vincular", "fojas"]
+    },
+    {
+      "id": "faq-030",
+      "categoria": "expedientes-pases",
+      "pregunta": "¿Qué hago si un expediente está bloqueado y no me habilita el pase?",
+      "respuesta": "Ingresá al expediente, buscá la solapa Actividades y seleccioná Cancelar todas las actividades pendientes para destrabar el pase.",
+      "keywords": ["bloqueado", "pase", "actividades", "cancelar actividades pendientes", "destrabar"]
+    },
+    {
+      "id": "faq-031",
+      "categoria": "expedientes-pases",
+      "pregunta": "¿Puedo recuperar con \"Adquirir\" un expediente que ya envié por error a otra área?",
+      "respuesta": "No si ya salió de tu poder por un pase. Debés consultar el Historial con el número de expediente para ver qué usuario o sector lo tiene y solicitar su devolución o reenvío.",
+      "keywords": ["adquirir", "recuperar", "pase por error", "historial", "devolucion", "reenvio"]
+    },
+    {
+      "id": "faq-032",
+      "categoria": "expedientes-pases",
+      "pregunta": "¿Cómo busco un expediente y consulto su historial o trámites?",
+      "respuesta": "Podés pegarlo en el buscador superior, usar la búsqueda avanzada (+ junto a la lupa) o ingresar en EE → Consultas (Tramitados por mí o Tramitados por mi repartición).",
+      "keywords": ["buscar expediente", "historial", "busqueda avanzada", "consultas", "tramitados por mi", "reparticion"]
+    },
+    {
+      "id": "faq-033",
+      "categoria": "expedientes-pases",
+      "pregunta": "¿Cómo funciona el buzón grupal (PVD) y quiénes ven los expedientes enviados ahí?",
+      "respuesta": "Los envíos a PVD quedan en el buzón grupal del sector; para consultar quiénes pueden recuperarlo o tienen acceso, se revisa en consulta de usuarios/buzón del sector correspondiente.",
+      "keywords": ["buzon grupal", "pvd", "acceso", "usuarios", "sector", "recuperar"]
+    },
+    {
+      "id": "faq-034",
+      "categoria": "expedientes-pases",
+      "pregunta": "¿Cómo se envía un expediente a Guarda Temporal y cómo se saca después?",
+      "respuesta": "Para enviarlo a Guarda Temporal, entrá al expediente y realizá el pase cambiando el estado a Guarda Temporal. Para sacarlo o recuperarlo se requiere una nota firmada por el superior indicando usuario, motivos y permisos (con vigencia acotada, por ejemplo 24 horas).",
+      "keywords": ["guarda temporal", "enviar", "sacar", "recuperar", "nota firmada", "24 horas", "archivo"]
+    },
+    {
+      "id": "faq-035",
+      "categoria": "expedientes-pases",
+      "pregunta": "¿Cómo hacer para que me devuelvan un expediente que mandé mal a otra repartición?",
+      "respuesta": "Una vez realizado el pase, el expediente queda bajo el control del sector o usuario destino. Para recuperarlo:<ul><li>Contactá al área receptora (por vía institucional o CCOO si corresponde) indicando número de expediente, motivo del error y destino correcto.</li><li>Pedí que adquieran el expediente si está en buzón grupal y hagan el re-pase a tu usuario o repartición.</li></ul>",
+      "keywords": ["devuelvan", "reparticion", "error", "pase", "re-pase", "buzon grupal", "ccoo"]
+    },
+    {
+      "id": "faq-036",
+      "categoria": "expedientes-pases",
+      "pregunta": "¿Cómo desbloquear \"Realizar Pase\" cuando hay una actividad pendiente?",
+      "respuesta": "El botón de pase se bloquea mientras existan tareas abiertas asociadas al expediente (por ejemplo, firmas o revisiones pendientes). Revisá qué actividad está en curso; si corresponde anular según el procedimiento de tu área, utilizá la opción para cancelar actividades pendientes (o coordiná el cierre con quien tenga la tarea) y recién entonces ejecutá Realizar Pase o Salir sin Pase.",
+      "keywords": ["desbloquear", "realizar pase", "actividad pendiente", "salir sin pase", "cancelar actividades"]
+    },
+    {
+      "id": "faq-037",
+      "categoria": "expedientes-pases",
+      "pregunta": "¿Cómo hago el seguimiento de un expediente?",
+      "respuesta": "Ingresá a EE y usá la solapa Consultas (búsqueda por número GDE o criterios generales). Allí podés verificar la ubicación actual, el historial de pases y los documentos vinculados (respetando restricciones de reserva), sin necesidad de pedir que te lo reasignen.",
+      "keywords": ["seguimiento", "expediente", "ubicacion", "historial", "consultas", "reserva"]
+    },
+    {
+      "id": "faq-038",
+      "categoria": "expedientes-pases",
+      "pregunta": "¿Cómo mandar un expediente a guarda temporal?",
+      "respuesta": "Solo debe hacerse cuando el circuito del expediente esté cerrado. Con el expediente abierto en EE (en tu buzón), seleccioná Realizar Pase, completá el motivo y, en el campo de estado, elegí Guarda Temporal para confirmar el archivo.",
+      "keywords": ["guarda temporal", "mandar", "enviar", "archivo", "realizar pase", "estado"]
+    },
+    {
+      "id": "faq-039",
+      "categoria": "expedientes-pases",
+      "pregunta": "¿Cómo sacar un expediente de guarda temporal?",
+      "respuesta": "La rehabilitación/extracción de Guarda Temporal requiere un permiso especial:<ul><li>Si tenés el permiso, ingresá a EE en la pestaña Rehabilitar expediente, buscá el número GDE y ejecutá la rehabilitación.</li><li>Si no lo tenés, enviá una Nota por CCOO al área o usuario habilitado consignando número de expediente, motivo y destino de asignación.</li></ul>",
+      "keywords": ["sacar", "guarda temporal", "rehabilitar expediente", "extraccion", "permiso especial", "ccoo"]
+    }
+  ]
+}
+```[cite: 3, 4]
